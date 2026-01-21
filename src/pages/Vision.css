@@ -1,0 +1,75 @@
+.hero-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: white;
+  padding: 100px 0;
+}
+
+.hero-section .section-title,
+.hero-section .section-subtitle {
+  color: white;
+}
+
+.challenge-section {
+  background: var(--bg-white);
+}
+
+.challenge-card {
+  border-left: 4px solid var(--primary-color);
+}
+
+.why-now-section {
+  background: var(--bg-light);
+}
+
+.proposal-section {
+  background: var(--bg-white);
+}
+
+.proposal-steps {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.proposal-step {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  align-items: flex-start;
+}
+
+.proposal-step:last-child {
+  margin-bottom: 0;
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.benefits-section {
+  background: var(--bg-light);
+}
+
+@media (max-width: 768px) {
+  .proposal-step {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .step-number {
+    margin: 0 auto;
+  }
+}
